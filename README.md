@@ -36,3 +36,7 @@ EdBytes – Game Development Internship
 
 ## Developer
 M. Aswin Muthaiya
+
+## Gameplay Demo
+
+[Watch Gameplay Demo] https://drive.google.com/file/d/18fP9TDsh1r_7cHFok2X9qgHFhbWbFYVf/view?usp=drivesdk
