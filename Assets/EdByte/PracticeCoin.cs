@@ -10,6 +10,8 @@ public partial class PracticeCoin : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         if (collected || other.GetComponent<PracticePlayer>() == null) return;
-        /* TODO: set collected, increment shared count and remove this coin once. */
+        collected = true;
+        count++;
+        Destroy(gameObject);
     }
 }
